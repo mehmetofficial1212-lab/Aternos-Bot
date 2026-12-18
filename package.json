@@ -1,0 +1,20 @@
+{
+  "name": "aternossmp-node-bots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AternosSMP report and market notification bots",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check bot-worker.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "mineflayer": "^4.31.0",
+    "dotenv": "^16.4.7"
+  }
+}
